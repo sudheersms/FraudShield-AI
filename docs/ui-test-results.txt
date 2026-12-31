@@ -1,0 +1,11 @@
+Chromium browser smoke test | Linux | local disposable database
+PASS desktop sign-in and demo Admin shortcut
+PASS dashboard with seeded history
+PASS review queue and three-model comparison
+PASS risk map navigation
+PASS model lab
+PASS PDF download
+PASS logout and demo Customer shortcut
+PASS mobile viewport 390 x 844
+PASS transfer request and local code confirmation
+Windows, Docker, remote SMTP and AWS have not been exercised.

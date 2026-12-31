@@ -1,0 +1,12 @@
+FRAUDSHIELD AI 2.0  |  WINDOWS
+
+1. Extract this ZIP to a fresh folder.
+2. Double-click START_WINDOWS.bat or run .\START_WINDOWS.bat in VS Code PowerShell.
+3. Wait for the browser and choose Admin. Keep the terminal running.
+4. Click a row in Review queue, then choose Compare models.
+5. Sign out and choose Customer to send a simulated transfer to priya.
+   The six-digit code appears in the local email preview.
+
+Requires Python 3.12 and internet during the first installation. No Node.js needed.
+The launcher chooses a free port if 8501 is already busy.
+All data and payments are simulated. Close the process with Ctrl+C.
