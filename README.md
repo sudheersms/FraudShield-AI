@@ -1,6 +1,10 @@
 # FraudShield AI 2.0
 A React and FastAPI simulation of a bank's fraud review workflow. SQLite stores synthetic accounts, transfers, reviews, risk explanations and audit events. A single Python process serves the frontend and API together.
 
+## Screenshot gallery
+
+[Sign-in page](https://raw.githubusercontent.com/sudheersms/FraudShield-AI/main/FraudShield-Screenshots/Main-Index.webp) · [Customer portal](FraudShield-Screenshots/Customer/) · [Analyst portal](FraudShield-Screenshots/Analyst/) · [Admin portal](FraudShield-Screenshots/Admin/) · [All 19 screenshots](FraudShield-Screenshots/)
+
 ## Run on Windows
 Extract into a fresh folder, open that folder in VS Code, and run in PowerShell
 
